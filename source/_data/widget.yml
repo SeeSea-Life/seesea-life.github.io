@@ -1,0 +1,7 @@
+top:
+  - class_name: card-christmas
+    name: 圣诞特效
+    icon: fas fa-snowflake
+    html: |
+      <button type="button" class="snow-switch" role="switch" aria-checked="false" aria-label="圣诞特效"></button>
+      <span class="snow-hint"></span>

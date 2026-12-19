@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 156">
+  <defs>
+    <linearGradient id="red" x2=".35" y2="1">
+      <stop stop-color="#fd7963"/><stop offset=".55" stop-color="#cd384b"/><stop offset="1" stop-color="#822339"/>
+    </linearGradient>
+    <linearGradient id="green" x2=".3" y2="1">
+      <stop stop-color="#56bc9c"/><stop offset="1" stop-color="#105553"/>
+    </linearGradient>
+    <linearGradient id="gold">
+      <stop stop-color="#d49045"/><stop offset=".4" stop-color="#fff1ac"/><stop offset="1" stop-color="#ebad57"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ffdc89" stop-opacity=".55"/><stop offset="1" stop-color="#ffbd66" stop-opacity="0"/></radialGradient>
+    <g id="box">
+      <rect x="5" y="32" width="94" height="74" rx="5"/>
+      <path fill="#231633" opacity=".24" d="M5 42H99V55L5 49Z"/>
+      <rect y="24" width="104" height="22" rx="4"/>
+      <path fill="#ffefca" opacity=".6" d="M19 64l2 5 5 2-5 2-2 6-2-6-5-2 5-2zm62 16 2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/>
+      <path fill="url(#gold)" d="M42 24H61V106H42Z"/>
+      <path fill="none" stroke="url(#gold)" stroke-width="7" d="M52 25C-7 23 32-23 52 25C73-23 111 23 52 25ZM52 25Q36 27 29 40M52 25Q69 29 72 40"/>
+      <path fill="#ecfaff" d="M1 31Q-4 18 22 22L39 24Q31 30 18 28T1 31M73 24Q108 16 104 31Q96 28 92 30T73 24"/>
+    </g>
+    <path id="star" d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10" fill="#fff1b3"/>
+  </defs>
+  <ellipse cx="113" cy="91" rx="113" ry="65" fill="url(#glow)"/>
+  <ellipse cx="114" cy="140" rx="110" ry="11" fill="#0a193d" opacity=".45"/>
+  <use href="#box" fill="url(#red)" transform="translate(48 18) rotate(-5 52 53) scale(1.1)"/>
+  <use href="#box" fill="url(#green)" transform="translate(134 59) rotate(6 52 53) scale(.8)"/>
+  <use href="#box" fill="url(#green)" transform="translate(13 88) rotate(-8 30 30) scale(.54)"/>
+  <path fill="#e2f5ff" d="M4 144Q18 136 37 140Q61 132 78 143Q124 138 149 144Q175 133 194 140Q222 138 229 145Q130 154 4 144"/>
+  <use href="#star" x="36" y="61"/><use href="#star" x="180" y="31"/><use href="#star" x="211" y="57"/>
+</svg>
